@@ -1,7 +1,10 @@
 <!doctype html>
 <html lang="pt-BR">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore um mapa interativo da eletrônica com áreas, temas e perfis de empresas.">
+<meta name="theme-color" content="#10273c">
 <title>Mapa da Eletrônica interativo</title>
 <style>
 :root{color-scheme:light;--navy:#10273c;--ink:#172d40;--muted:#42596c;--border:#cfdae4;--accent:#ffcc49}
@@ -31,6 +34,8 @@ dialog{border:1px solid var(--border);border-radius:16px;color:var(--ink);paddin
 @media(max-width:820px){main{grid-template-columns:minmax(0,1fr);padding:.65rem}#viewport{height:55dvh;min-height:270px}#result-list{max-height:none}#viewport[data-overview="true"]{height:auto;min-height:0;aspect-ratio:4577/2582}}
 @media(max-width:600px){dialog{margin:auto auto .4rem}}
 </style>
+</head>
+<body>
 <header><span>Engenharia Elétrica · UFOP</span><h1>Mapa da Eletrônica interativo</h1></header>
 <main>
 <section aria-labelledby="map-heading">
@@ -224,4 +229,5 @@ function renderIndex(query=''){
 document.querySelector('#search').addEventListener('input',event=>renderIndex(event.target.value));
 renderIndex();
 </script>
+</body>
 </html>
